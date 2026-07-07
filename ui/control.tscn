@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://dx7dqe3e6bs4e"]
+
+[ext_resource type="Texture2D" uid="uid://rj5iv7sqctm2" path="res://assets/ui/1512.png" id="1_elkka"]
+[ext_resource type="Script" uid="uid://du5owvr36ll40" path="res://ui/control.gd" id="1_sq3tw"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_sq3tw"]
+texture = ExtResource("1_elkka")
+
+[node name="Control" type="Control" unique_id=1261431751]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_sq3tw")
+
+[node name="Panel" type="Panel" parent="." unique_id=872598158]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+scale = Vector2(15, 15)
+theme_override_styles/panel = SubResource("StyleBoxTexture_sq3tw")

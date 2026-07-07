@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://b5hth4feioll"]
+
+[ext_resource type="Texture2D" uid="uid://cv0scjdkpov4n" path="res://assets/environment/1517.png" id="1_l1rk1"]
+[ext_resource type="PackedScene" uid="uid://dkcc2dfcdr00c" path="res://player/player.tscn" id="2_vasa2"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_vasa2"]
+texture = ExtResource("1_l1rk1")
+
+[node name="Game" type="Node2D" unique_id=1748335273]
+
+[node name="Panel" type="Panel" parent="." unique_id=1940968657]
+offset_right = 600.0
+offset_bottom = 600.0
+theme_override_styles/panel = SubResource("StyleBoxTexture_vasa2")
+
+[node name="Node2D" parent="." unique_id=1176880596 instance=ExtResource("2_vasa2")]
+position = Vector2(148.99998, 385.99997)
+scale = Vector2(0.06, 0.06)
